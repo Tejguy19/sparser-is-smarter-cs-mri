@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+code/results/recons.npz
+.DS_Store
